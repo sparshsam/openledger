@@ -50,21 +50,21 @@ export function PublicHeader() {
             src="/icons/ledger-icon-header.png"
             alt=""
             style={{
-              width: 28,
-              height: 28,
+              width: 24,
+              height: 24,
               borderRadius: 8,
               flexShrink: 0,
             }}
           />
-          <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
+          <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.0 }}>
             <span
               style={{
                 fontSize: 10,
                 fontWeight: 700,
-                letterSpacing: "0.06em",
+                letterSpacing: "0.08em",
                 textTransform: "uppercase",
                 color: "var(--text-tertiary)",
-                opacity: 0.5,
+                opacity: 0.55,
               }}
             >
               OPEN
@@ -72,9 +72,8 @@ export function PublicHeader() {
             <span
               style={{
                 fontSize: 14,
-                fontWeight: 500,
+                fontWeight: 600,
                 color: "var(--text)",
-                marginTop: -2,
               }}
             >
               Ledger
