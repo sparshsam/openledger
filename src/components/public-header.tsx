@@ -37,34 +37,23 @@ export function PublicHeader() {
       >
         <Link
           href="/"
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 6,
-            flexShrink: 0,
-            textDecoration: "none",
-          }}
+          className="flex items-center gap-1.5 group shrink-0"
           aria-label="OpenLedger home"
         >
           <img
             src="/icons/ledger-icon-header.png"
             alt=""
-            style={{
-              width: 24,
-              height: 24,
-              borderRadius: 8,
-              flexShrink: 0,
-            }}
+            style={{ width: 28, height: 28, borderRadius: 8, flexShrink: 0 }}
           />
-          <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.0 }}>
+          <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
             <span
               style={{
                 fontSize: 10,
                 fontWeight: 700,
-                letterSpacing: "0.08em",
+                letterSpacing: "0.06em",
                 textTransform: "uppercase",
-                color: "var(--text-tertiary)",
-                opacity: 0.55,
+                color: "var(--text-muted)",
+                opacity: 0.5,
               }}
             >
               OPEN
@@ -72,8 +61,9 @@ export function PublicHeader() {
             <span
               style={{
                 fontSize: 14,
-                fontWeight: 600,
-                color: "var(--text)",
+                fontWeight: 500,
+                marginTop: -2,
+                color: "var(--text-primary)",
               }}
             >
               Ledger
