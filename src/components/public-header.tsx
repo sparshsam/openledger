@@ -38,14 +38,48 @@ export function PublicHeader() {
         <Link
           href="/"
           style={{
-            fontSize: 18,
-            fontWeight: 700,
-            color: "var(--text-primary)",
+            display: "flex",
+            alignItems: "center",
+            gap: 6,
+            flexShrink: 0,
             textDecoration: "none",
-            letterSpacing: "-0.02em",
           }}
+          aria-label="OpenLedger home"
         >
-          OpenLedger
+          <img
+            src="/icons/ledger-icon-header.png"
+            alt=""
+            style={{
+              width: 28,
+              height: 28,
+              borderRadius: 8,
+              flexShrink: 0,
+            }}
+          />
+          <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
+            <span
+              style={{
+                fontSize: 10,
+                fontWeight: 700,
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                color: "var(--text-tertiary)",
+                opacity: 0.5,
+              }}
+            >
+              OPEN
+            </span>
+            <span
+              style={{
+                fontSize: 14,
+                fontWeight: 500,
+                color: "var(--text)",
+                marginTop: -2,
+              }}
+            >
+              Ledger
+            </span>
+          </div>
         </Link>
 
         <nav style={{ display: "flex", alignItems: "center", gap: 4 }}>

@@ -124,6 +124,20 @@ npx vercel alias set <deploy-id> ledger.kovina.org  # Explicit production alias
 | `docs/superpowers/specs/2026-06-25-v0.10.0-financial-report-redesign.md` | Full v0.10 spec |
 | `docs/superpowers/plans/2026-06-25-v0.10.0-financial-report-redesign.md` | Implementation plan |
 
+## Branding Architecture
+
+OpenLedger is part of the **Open Product Family** under the **Kovina** ecosystem.
+
+```
+Kovina -> OPEN -> OpenLedger (product: "Ledger")
+```
+
+- **OPEN** is the shared family prefix. "OPEN" in headers is uppercase, small, faint — no icon.
+- **OpenLedger** is the full application name. In the header, only "Ledger" appears under the OPEN label.
+- **OpenPalette** is the canonical design reference for color tokens, spacing, and component patterns.
+- All OPEN products share the same header lockup structure: `[app icon] OPEN / {ProductName}`
+- See `docs/BRANDING.md` for full branding documentation and header implementation reference.
+
 ## Branch Naming
 
 - `feat/*`, `fix/*`, `docs/*`, `refactor/*`, `chore/*`

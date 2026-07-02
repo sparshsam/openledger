@@ -125,6 +125,20 @@ Google OAuth was broken due to a **Supabase project mismatch**. The auth cookie 
 6. **Branch naming:** `feat/*`, `fix/*`, `docs/*`, `refactor/*`, `chore/*`.
 7. **Auth:** Rebuilt matching OpenSprout's pattern. Middleware has zero auth logic. All auth state comes from server callback + `useAuth()` hook.
 
+## Branding Architecture
+
+OpenLedger is part of the **Open Product Family** under the **Kovina** ecosystem.
+
+```
+Kovina -> OPEN -> OpenLedger (product: "Ledger")
+```
+
+- **OPEN** is the shared family prefix. "OPEN" in headers is uppercase, small, faint — no icon.
+- **OpenLedger** is the full application name. In the header, only "Ledger" appears under the OPEN label.
+- **OpenPalette** is the canonical design reference for color tokens, spacing, and component patterns.
+- All OPEN products share the same header lockup structure: `[app icon] OPEN / {ProductName}`
+- See `docs/BRANDING.md` for full branding documentation and header implementation reference.
+
 ## Ecosystem Standards
 
 All ecosystem repos follow: https://github.com/sparshsam/ecosystem-standards
