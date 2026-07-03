@@ -1,8 +1,8 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/icon-source.png">
-    <img src="assets/branding/icon-source.png" width="96" height="96" alt="OpenLedger">
-  </picture>
+  <img src="assets/branding/icon.png" width="72" alt="OpenLedger">
+</div>
+
+<div align="center">
   <h1 align="center">OpenLedger</h1>
   <p align="center">
     <strong>A private, local-first personal finance ledger.</strong>
