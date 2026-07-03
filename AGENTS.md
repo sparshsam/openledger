@@ -8,9 +8,9 @@ OpenLedger is a private, local-first finance tool. Warm ledger aesthetic, editor
 
 ## Current Release
 
-**v0.10.7** (2026-06-27) — Search & Financial Memory
+**v0.11.1** (2026-07-02) — Open Product Family Branding
 **Live domain:** https://ledger.kovina.org
-**Status:** Production — merchant profiles, advanced search, monthly highlights, reconciliation, budget learning, financial insights, multi-currency. All 314 tests pass.
+**Status:** Production — header lockup redesigned, full icon suite generated from master, OpenPalette alignment, branding documentation established.
 
 ## Auth — Complete Rebuild (June 27)
 
@@ -133,10 +133,12 @@ OpenLedger is part of the **Open Product Family** under the **Kovina** ecosystem
 Kovina -> OPEN -> OpenLedger (product: "Ledger")
 ```
 
-- **OPEN** is the shared family prefix. "OPEN" in headers is uppercase, small, faint — no icon.
-- **OpenLedger** is the full application name. In the header, only "Ledger" appears under the OPEN label.
+- **OPEN** is the shared family prefix. "OPEN" in headers is uppercase (tracking 0.06em, opacity-50).
+- **OpenLedger** is the full application name. Header lockup: `[app icon] OPEN / Ledger` (stacked, icon 28px, leading-tight).
 - **OpenPalette** is the canonical design reference for color tokens, spacing, and component patterns.
 - All OPEN products share the same header lockup structure: `[app icon] OPEN / {ProductName}`
+- **Icon pipeline:** All app icons generated from `openledger_light_mode.png` (1024x1024 master) via `scripts/generate-icons.js` using Lanczos resampling. 155 assets produced for Windows ICO, MSIX, Android, iOS, macOS, Web/PWA, social OG, and GitHub.
+- **Favicon:** Replaced favicon-16x16.png, favicon-32x32.png, icon-192x192.png, icon-512x512.png with new generated assets.
 - See `docs/BRANDING.md` for full branding documentation and header implementation reference.
 
 ## Ecosystem Standards
