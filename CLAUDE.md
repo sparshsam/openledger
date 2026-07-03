@@ -5,9 +5,9 @@
 OpenLedger is a private, local-first finance tool for everyday budgeting and records.
 Built with Next.js + TypeScript. Formerly QuietLedger.
 
-**Current Release:** v0.11.1 (2026-07-02)
+**Current Release:** v0.11.1 (2026-07-03)
 **Live domain:** https://ledger.kovina.org
-**Deploy status:** Local (PR #37 open — v0.10.8 & v0.10.9, PR #38 open — v0.11.0, v0.11.1 pending)
+**Deploy status:** Local (v0.11.1 committed, deploy pending)
 
 Releases:
            v0.11.1 — Open Product Family Branding (header lockup redesign, icon pipeline, OpenPalette alignment, full icon suite)
@@ -42,13 +42,16 @@ Releases:
 
 ## Status — v0.11.1 (Open Product Family Branding)
 
-### v0.11.1 — Open Product Family Branding (July 2)
+### v0.11.1 — Open Product Family Branding (July 3)
 - **Header lockup:** Changed from plain text "OpenLedger" to `[OL icon] OPEN / Ledger` stacked lockup
 - **docs/BRANDING.md:** Created with Kovina → OPEN → Ledger hierarchy and brand rules
 - **Header icon:** Generated ledger-icon-header.png (96px) from 1024x1024 source master
 - **Icon generation:** 155 assets generated from `openledger_light_mode.png` via Lanczos: Windows ICO, MSIX, Android, iOS, macOS, Web/PWA, social OG, GitHub
-- **Favicon update:** Replaced favicon-16x16.png, favicon-32x32.png, icon-192x192.png, icon-512x512.png with new generated assets
+- **Favicon update:** Replaced favicon-16x16.png, favicon-32x32.png, icon-192x192.png, icon-512x512.png with new generated assets from master. Removed old SVG favicon.
 - **OpenPalette alignment:** Lockup CSS matched to canonical spec (icon 28px, leading-tight, OPEN tracking 0.06em opacity-50, product font-medium -mt-0.5)
+- **README header:** Added generated app icon (icon.png, 72px) to README.md header
+- **Social preview:** Added GitHub social preview image (1200x630 OG) generated from app master
+- **Favicon regeneration:** Regenerated all favicons (favicon-16x16.png, favicon-32x32.png, favicon.ico) from source master PNG to fix resolution quality
 
 ### v0.11.0 — Platform Readiness (June 28)
 

@@ -8,9 +8,9 @@ OpenLedger is a private, local-first finance tool. Warm ledger aesthetic, editor
 
 ## Current Release
 
-**v0.11.1** (2026-07-02) — Open Product Family Branding
+**v0.11.1** (2026-07-03) — Open Product Family Branding
 **Live domain:** https://ledger.kovina.org
-**Status:** Production — header lockup redesigned, full icon suite generated from master, OpenPalette alignment, branding documentation established.
+**Status:** Production — header lockup redesigned, full icon suite generated from master, OpenPalette alignment, branding documentation established, favicon regeneration, README header icon, GitHub social preview image.
 
 ## Auth — Complete Rebuild (June 27)
 
