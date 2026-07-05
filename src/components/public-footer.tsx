@@ -20,10 +20,42 @@ export function PublicFooter() {
         }}
       >
         <div style={{ maxWidth: 280 }}>
-          <strong style={{ fontSize: 15, fontWeight: 700, display: "block", marginBottom: 6 }}>
-            OpenLedger
-          </strong>
-          <span style={{ fontSize: 13, color: "var(--text-tertiary)", lineHeight: 1.5 }}>
+          <Link
+            href="/"
+            style={{ display: "inline-flex", alignItems: "center", gap: 6, textDecoration: "none", marginBottom: 8 }}
+            aria-label="OpenLedger home"
+          >
+            <img
+              src="/icons/ledger-icon-header.png"
+              alt=""
+              style={{ width: 28, height: 28, borderRadius: 8, flexShrink: 0 }}
+            />
+            <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
+              <span
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  letterSpacing: "0.06em",
+                  textTransform: "uppercase",
+                  color: "var(--text-muted)",
+                  opacity: 0.5,
+                }}
+              >
+                OPEN
+              </span>
+              <span
+                style={{
+                  fontSize: 14,
+                  fontWeight: 500,
+                  marginTop: -2,
+                  color: "var(--text-primary)",
+                }}
+              >
+                Ledger
+              </span>
+            </div>
+          </Link>
+          <span style={{ fontSize: 13, color: "var(--text-tertiary)", lineHeight: 1.5, display: "block" }}>
             A private, editorial personal finance ledger. Know where your money went.
           </span>
         </div>
@@ -40,16 +72,29 @@ export function PublicFooter() {
 
       <div
         style={{
-          maxWidth: 1280,
-          margin: "32px auto 0",
+          display: "flex",
+          justifyContent: "center",
           paddingTop: 24,
+          marginTop: 32,
           borderTop: "1px solid var(--border)",
-          fontSize: 12,
-          color: "var(--text-tertiary)",
-          textAlign: "center",
         }}
       >
-        OpenLedger &middot; Free &amp; open-source &middot; AGPL-3.0
+        <a
+          href="https://kovina.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="KOVINA — Personal software. Forged to last."
+          style={{
+            fontWeight: 700,
+            fontSize: 13,
+            letterSpacing: "0.1em",
+            color: "var(--text-primary)",
+            textDecoration: "none",
+            fontFamily: "Inter, 'Arial Black', Arial, sans-serif",
+          }}
+        >
+          KOVINA
+        </a>
       </div>
     </footer>
   );
