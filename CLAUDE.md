@@ -7,7 +7,7 @@ Built with Next.js + TypeScript. Formerly QuietLedger.
 
 **Current Release:** v0.11.1 (2026-07-03)
 **Live domain:** https://ledger.kovina.org
-**Deploy status:** Local (v0.11.1 committed, deploy pending)
+**Deploy status:** ✅ Live — deployed 2026-07-04 (deploy ID `dpl_FiZA8FZnwU95FR576GjpM8HVTCzz`)
 
 Releases:
            v0.11.1 — Open Product Family Branding (header lockup redesign, icon pipeline, OpenPalette alignment, full icon suite)

@@ -28,15 +28,7 @@ export function LegalLayout({ title, children }: { title: string; children: Reac
         >
           {title}
         </h1>
-        <div
-          style={{
-            fontSize: 15,
-            lineHeight: 1.7,
-            color: "var(--text-secondary)",
-          }}
-        >
-          {children}
-        </div>
+        <div className="legal-body">{children}</div>
       </main>
       <PublicFooter />
     </>
