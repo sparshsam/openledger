@@ -58,7 +58,7 @@ export default function AboutPage() {
           >
             Think of it as a simple notebook for your finances. You write down each transaction,
             organise it by account and category, and come back later to see the full picture.
-            There are no graphs fighting for your attention, no "you could save more"
+            There are no graphs fighting for your attention, no &ldquo;you could save more&rdquo;
             nudges, and no charts trying to sell you something.
           </p>
           <p
