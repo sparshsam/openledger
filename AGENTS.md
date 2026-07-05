@@ -144,3 +144,12 @@ Kovina -> OPEN -> OpenLedger (product: "Ledger")
 ## Ecosystem Standards
 
 All ecosystem repos follow: https://github.com/sparshsam/ecosystem-standards
+
+## Privacy & Legal
+
+- Privacy Policy: https://ledger.kovina.org/privacy
+- Terms of Service: https://ledger.kovina.org/terms
+- Conforms to the Kovina Privacy & Terms Standard (v1.0, 2026-07-02)
+- Pages: `src/app/privacy/page.tsx`, `src/app/terms/page.tsx` (both use `<LegalLayout>`)
+- Footer links to `/privacy` and `/terms` via `public-footer.tsx`
+- Contact: sparshsam@gmail.com

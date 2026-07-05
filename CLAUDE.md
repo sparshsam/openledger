@@ -164,3 +164,12 @@ Kovina -> OPEN -> OpenLedger (product: "Ledger")
 2. Run validation (`npm run lint && npm run typecheck && npm run build`) before every PR.
 3. Open a PR for every merge. No direct pushes to `main`.
 4. Branch protection: 1 approval required, CI checks must pass, enforce admins enabled.
+
+## Privacy & Legal
+
+- **Privacy Policy:** https://ledger.kovina.org/privacy
+- **Terms of Service:** https://ledger.kovina.org/terms
+- Conforms to the [Kovina Privacy & Terms Standard](https://github.com/sparshsam/kovina/blob/main/standards/privacy-terms-standard.md)
+- Last updated: July 4, 2026
+- Pages: `src/app/privacy/page.tsx` and `src/app/terms/page.tsx` (uses `<LegalLayout>` component)
+- Contact: sparshsam@gmail.com
